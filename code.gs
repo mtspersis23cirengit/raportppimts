@@ -1,7 +1,7 @@
 /*************************************************************
  * E-RAPOR DIGITAL 
  *************************************************************/
-var SPREADSHEET_ID = 'ISI DENGAN ID SPREADSHEET ANDA';
+var SPREADSHEET_ID = '1zyAcHYeKNCunCUrAG3U4TZKVQSBtLcfbmX4-KcLRLEc';
 var APP_SECRET = 'eRapor#Stabil#2026#abughazi';
 
 var _sysTag='ERAPOR-PESANTREN-2026-A1B2';
